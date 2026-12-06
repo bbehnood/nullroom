@@ -1,0 +1,10 @@
+[package]
+name = "nullroom"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Ephermal chat room written in rust"
+repository = "https://github.com/bbehnood/nullroom"
+readme = "README.md"
+
+[dependencies]
